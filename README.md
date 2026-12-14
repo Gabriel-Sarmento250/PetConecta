@@ -36,3 +36,64 @@ Aplicativo mobile desenvolvido em **React Native + Expo + TypeScript** para divu
 | **Favoritos** | Lista de pets favoritados |
 
 ## 📂 Estrutura do projeto
+
+```
+PetConecta/
+├── assets/
+├── src/
+│   ├── components/
+│   │   └── PetCard.tsx
+│   ├── screens/
+│   │   ├── HomeScreen.tsx
+│   │   ├── DetalhesScreen.tsx
+│   │   ├── CadastrarScreen.tsx
+│   │   ├── EditarScreen.tsx
+│   │   └── FavoritosScreen.tsx
+│   ├── services/
+│   │   ├── api.ts
+│   │   └── storage.ts
+│   └── types/
+│       └── Pet.ts
+├── App.tsx
+├── app.json
+├── eas.json
+└── package.json
+```
+
+## 🚀 Como rodar
+
+### Pré-requisitos
+- Node.js
+- Expo CLI (`npx expo`)
+- Expo Go no celular ou emulador Android/iOS
+
+### Passo a passo
+
+```bash
+# Clone o repositório
+git clone https://github.com/Gabriel-Sarmento250/PetConecta.git
+cd PetConecta
+
+# Instale as dependências
+npm install
+
+# Inicie o projeto
+npx expo start
+```
+
+Depois, escaneie o QR Code com o **Expo Go** ou pressione `a`/`i` para abrir no emulador.
+
+### Build com EAS
+
+```bash
+# Build de preview (gera APK)
+eas build --profile preview --platform android
+```
+
+## 👤 Autor
+
+**Gabriel Sarmento Visconti**
+
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
+📍 Guarulhos, SP
+📧 gabrielsarmentovisconti@gmail.com
